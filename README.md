@@ -175,3 +175,9 @@ npm run preview
 - **Developer:** Barath (`Barath-codes-007`)
 - **Historical Inspiration:** Atari *Breakout* (1976 arcade original by Nolan Bushnell, Steve Bristow, Steve Wozniak, Steve Jobs, and Gary Waters)
 - **Built With:** TypeScript, Phaser 3, Vite, Vitest, and Web Audio API
+
+---
+
+## License
+
+This project is licensed under the MIT License — see [LICENSE](./LICENSE).
